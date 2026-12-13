@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "tommod",
+  "version": "${version}",
+  "name": "TomMod",
+  "description": "Modmenü auf /TomMod mit Spawner-Macro und Twitch-Giveaway",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["de.tommod.TomModClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "breaks": {
+    "spawnermacro": "*",
+    "f8menu": "*"
+  }
+}

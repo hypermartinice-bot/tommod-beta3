@@ -1,0 +1,32 @@
+MOD BAUEN (kostenlos über GitHub)
+1. ZIP entpacken.
+2. Auf github.com anmelden, "+" > "New repository" > Name tommod > erstellen.
+3. "uploading an existing file" anklicken, den GANZEN INHALT des Ordners tommod
+   (auch den Ordner .github) hineinziehen, "Commit changes".
+4. Oben auf "Actions": "Mod bauen" läuft ein paar Minuten.
+   Fehlt "Mod bauen": "Add file" > "Create new file", als Namen
+   .github/workflows/build.yml eintippen, Inhalt der Datei hineinkopieren, speichern.
+5. Grüner Haken: Lauf anklicken, unten "tommod" herunterladen und entpacken.
+   Rotes X: Fehlermeldung kopieren und mir schicken.
+
+INSTALLIEREN
+- Aus dem mods-Ordner LÖSCHEN: spawner-macro-1.0.0.jar (und f8menu, falls vorhanden)
+- tommod-3.1.1.jar und Fabric API (für 1.21.11) in den Ordner "mods" legen
+
+BENUTZEN
+- /TomMod öffnet das Menü
+- Spawner-Macro > Start-Taste anklicken > Taste drücken, Minuten eintragen (Standard 2). Danach Menü schließen,
+  Spawner anschauen, Taste drücken (nochmal drücken = aus)
+- GIVEAWAY!: Twitch-Name, Nachricht, Minuten eingeben
+- Nach Ablauf dreht sich das Glücksrad, danach 1 Minute Gewinner-Chat
+- Nicht da? GIVEAWAY! > Reroll. /giveaway end entfernt alles
+- Vouches: Spielername eingeben und bewerten (sieht nur du)
+- Spawner-Macro, Sellmacro und Auction gehen nur auf hugosmp.net
+- Profilbild kommt von unavatar.io (ca. 25 Abrufe pro Tag)
+- Prüfe die Serverregeln: Macros sind auf vielen Servern verboten (Bann-Gefahr).
+
+SELLMACRO
+- Kachel "Sellmacro": Items anklicken (grün = wird verkauft), Start-Taste wählen (Standard Z)
+- Taste drücken = an, nochmal drücken = aus (Menü geht zu und bleibt zu)
+- Menü voll -> Haken "Verkaufen" -> von vorne
+- Menü mit ESC geschlossen, Macro noch an -> nach 5 Sekunden wieder /sell (im Menü änderbar)
